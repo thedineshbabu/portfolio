@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dinesh Manoharan — Platform Architect. Personal portfolio showcasing projects, skills, and expertise in cloud, AI, and Agentic AI." />
+  <meta name="author" content="Dinesh Manoharan" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="Dinesh Manoharan | Platform Architect" />
+  <meta property="og:description" content="Platform Architect — portfolio, projects, and expertise in cloud, AI &amp; Agentic AI." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://thedineshbabu.dev" />
+
+  <title>Dinesh Manoharan | Platform Architect</title>
+
+  <!-- Google Fonts: Fira Code (monospace) + Inter (sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stylesheets — order matters: themes first, then components, then layout -->
+  <link rel="stylesheet" href="styles/themes.css" />
+  <link rel="stylesheet" href="styles/terminal.css" />
+  <link rel="stylesheet" href="styles/animations.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+
+  <!-- ====================================================
+       NAVIGATION BAR
+       Fixed at top with blur, dark/light toggle, hamburger
+       ==================================================== -->
+  <nav class="navbar nav-animate" id="navbar">
+    <div class="navbar__inner">
+      <!-- Logo / Brand -->
+      <a href="#hero" class="navbar__logo">
+        dinesh<span class="navbar__logo-caret">_</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="navbar__links" id="navLinks">
+        <li><a href="#hero" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- Controls: theme toggle + hamburger -->
+      <div class="navbar__controls">
+        <!-- Dark/Light Mode Toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+          <span class="theme-toggle__icon" id="themeIcon">&#9790;</span>
+        </button>
+
+        <!-- Hamburger Menu (mobile only) -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+          <span class="hamburger__bar"></span>
+          <span class="hamburger__bar"></span>
+          <span class="hamburger__bar"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Navigation Overlay -->
+  <div class="mobile-nav" id="mobileNav">
+    <ul class="mobile-nav__links">
+      <li><a href="#hero" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ====================================================
+       HERO SECTION
+       Full-viewport terminal with typing effect
+       ==================================================== -->
+  <section class="hero section" id="hero">
+    <div class="hero__terminal">
+      <div class="terminal terminal--scanlines">
+        <!-- Terminal title bar with traffic-light dots -->
+        <div class="terminal__header">
+          <span class="terminal__dot terminal__dot--red"></span>
+          <span class="terminal__dot terminal__dot--yellow"></span>
+          <span class="terminal__dot terminal__dot--green"></span>
+          <span class="terminal__title">dinesh@architect: ~</span>
+        </div>
+        <!-- Terminal body — typing effect fills this area -->
+        <div class="terminal__body" id="heroTerminal">
+          <!-- Lines will be injected here by typing.js -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll-down indicator -->
+    <a href="#about" class="hero__scroll-indicator scroll-indicator" aria-label="Scroll down">
+      &#8595;
+    </a>
+  </section>
+
+  <!-- ====================================================
+       ABOUT SECTION
+       Split layout: terminal photo card + bio text
+       ==================================================== -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section__title reveal">about_me</h2>
+
+      <div class="about__grid">
+        <!-- Left: Terminal photo card -->
+        <div class="terminal terminal--card reveal reveal--left">
+          <div class="terminal__header">
+            <span class="terminal__dot terminal__dot--red"></span>
+            <span class="terminal__dot terminal__dot--yellow"></span>
+            <span class="terminal__dot terminal__dot--green"></span>
+            <span class="terminal__title">profile.jpg</span>
+          </div>
+          <div class="terminal__body" style="text-align:center; padding: 24px;">
+            <div class="terminal__photo-frame">
+              <!-- Replace src with your actual profile photo -->
+              <img
+                src="https://api.dicebear.com/7.x/bottts-neutral/svg?seed=DineshManoharan"
+                alt="Dinesh Manoharan — Profile Photo"
+                loading="lazy"
+                width="200"
+                height="200"
+              />
+            </div>
+            <p class="terminal__output" style="margin-top: 8px; font-size: 0.8rem;">
+              // replace with your photo
+            </p>
+          </div>
+        </div>
+
+        <!-- Right: Bio text with terminal-style prompts -->
+        <div class="about__bio reveal reveal--right">
+          <div class="about__bio-line">
+            <strong class="terminal__highlight">Platform Architect</strong> with a passion
+            for designing scalable, resilient systems and driving innovation through
+            <strong class="terminal__highlight">AI</strong> &amp;
+            <strong class="terminal__highlight">Agentic AI</strong>.
+          </div>
+          <div class="about__bio-line">
+            I specialize in architecting end-to-end platform solutions — from
+            cloud infrastructure and microservices to AI-powered workflows and
+            intelligent automation.
+          </div>
+          <div class="about__bio-line">
+            Currently exploring the frontier of <strong class="terminal__highlight">Agentic AI</strong>
+            — building autonomous systems that reason, plan, and act. Deeply interested
+            in how AI agents can transform software engineering and operations.
+          </div>
+          <div class="about__bio-line">
+            When I'm not architecting platforms, you'll find me experimenting with
+            LLMs, contributing to open-source projects, or diving into the latest
+            in cloud-native and AI research.
+          </div>
+          <div class="about__bio-line">
+            Driven by curiosity and a commitment to elegant, maintainable architecture.
+            Let's build something intelligent together.
+          </div>
+
+          <div style="margin-top: 24px;">
+            <span class="skill-tag">Platform Architect</span>
+            <span class="skill-tag">AI Enthusiast</span>
+            <span class="skill-tag">Agentic AI</span>
+            <span class="skill-tag">Open Source</span>
+            <span class="skill-tag">Continuous Learner</span>
+            <span class="skill-tag">Problem Solver</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       SKILLS SECTION
+       Categorized skills with bars and tag badges
+       ==================================================== -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h2 class="section__title reveal">skills</h2>
+
+      <div class="skills__categories">
+
+        <!-- Frontend -->
+        <div class="skills__category reveal delay-1">
+          <h3 class="skills__category-title">Frontend</h3>
+          <!-- Skill bars -->
+          <div class="skill-bar">
+            <div class="skill-bar__label">
+              <span>HTML5 / CSS3</span><span>95%</span>
+            </div>
+            <div class="skill-bar__track">
+              <div class="skill-bar__fill" data-width="95"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar__label">
+              <span>JavaScript / TypeScript</span><span>90%</span>
+            </div>
+            <div class="skill-bar__track">
+              <div class="skill-bar__fill" data-width="90"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar__label">
+              <span>React / Next.js</span><span>85%</span>
+            </div>
+            <div class="skill-bar__track">
+              <div class="skill-bar__fill" data-width="85"></div>
+            </div>
+          </div>
+          <!-- Tags -->
+          <div class="skills__tags">
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">TypeScript</span>
+            <span class="skill-tag">React</span>
+            <span class="skill-tag">Next.js</span>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skills__category reveal delay-2">
+          <h3 class="skills__category-title">Backend</h3>
+          <div class="skill-bar">
+            <div class="skill-bar__label">
+              <span>Node.js / Express</span><span>90%</span>
+            </div>
+            <div class="skill-bar__track">
+              <div class="skill-bar__fill skill-bar__fill--green" data-width="90"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar__label">
+              <span>Python / Django</span><span>80%</span>
+            </div>
+            <div class="skill-bar__track">
+              <div class="skill-bar__fill skill-bar__fill--green" data-width="80"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar__label">
+              <span>REST / GraphQL APIs</span><span>85%</span>
+            </div>
+            <div class="skill-bar__track">
+              <div class="skill-bar__fill skill-bar__fill--green" data-width="85"></div>
+            </div>
+          </div>
+          <div class="skills__tags">
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Express</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Django</span>
+            <span class="skill-tag">GraphQL</span>
+            <span class="skill-tag">REST</span>
+          </div>
+        </div>
+
+        <!-- DevOps / Cloud -->
+        <div class="skills__category reveal delay-3">
+          <h3 class="skills__category-title">DevOps &amp; Cloud</h3>
+          <div class="skill-bar">
+            <div class="skill-bar__label">
+              <span>AWS / Azure</span><span>85%</span>
+            </div>
+            <div class="skill-bar__track">
+              <div class="skill-bar__fill skill-bar__fill--purple" data-width="85"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar__label">
+              <span>Docker / Kubernetes</span><span>80%</span>
+            </div>
+            <div class="skill-bar__track">
+              <div class="skill-bar__fill skill-bar__fill--purple" data-width="80"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar__label">
+              <span>CI/CD (GitHub Actions)</span><span>85%</span>
+            </div>
+            <div class="skill-bar__track">
+              <div class="skill-bar__fill skill-bar__fill--purple" data-width="85"></div>
+            </div>
+          </div>
+          <div class="skills__tags">
+            <span class="skill-tag">AWS</span>
+            <span class="skill-tag">Azure</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Kubernetes</span>
+            <span class="skill-tag">Terraform</span>
+            <span class="skill-tag">GitHub Actions</span>
+          </div>
+        </div>
+
+        <!-- AI & Agentic AI -->
+        <div class="skills__category reveal delay-4">
+          <h3 class="skills__category-title">AI &amp; Agentic AI</h3>
+          <div class="skill-bar">
+            <div class="skill-bar__label">
+              <span>LLMs / Prompt Engineering</span><span>85%</span>
+            </div>
+            <div class="skill-bar__track">
+              <div class="skill-bar__fill skill-bar__fill--orange" data-width="85"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar__label">
+              <span>Agentic AI / AI Agents</span><span>80%</span>
+            </div>
+            <div class="skill-bar__track">
+              <div class="skill-bar__fill skill-bar__fill--orange" data-width="80"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar__label">
+              <span>RAG / Vector Databases</span><span>75%</span>
+            </div>
+            <div class="skill-bar__track">
+              <div class="skill-bar__fill skill-bar__fill--orange" data-width="75"></div>
+            </div>
+          </div>
+          <div class="skills__tags">
+            <span class="skill-tag">OpenAI</span>
+            <span class="skill-tag">LangChain</span>
+            <span class="skill-tag">CrewAI</span>
+            <span class="skill-tag">AutoGen</span>
+            <span class="skill-tag">RAG</span>
+            <span class="skill-tag">Prompt Engineering</span>
+            <span class="skill-tag">LLMs</span>
+          </div>
+        </div>
+
+        <!-- Tools & Others -->
+        <div class="skills__category reveal delay-5">
+          <h3 class="skills__category-title">Tools &amp; Others</h3>
+          <div class="skill-bar">
+            <div class="skill-bar__label">
+              <span>Git / GitHub</span><span>95%</span>
+            </div>
+            <div class="skill-bar__track">
+              <div class="skill-bar__fill skill-bar__fill--orange" data-width="95"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar__label">
+              <span>Linux / Shell</span><span>85%</span>
+            </div>
+            <div class="skill-bar__track">
+              <div class="skill-bar__fill skill-bar__fill--orange" data-width="85"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar__label">
+              <span>Databases (SQL / NoSQL)</span><span>80%</span>
+            </div>
+            <div class="skill-bar__track">
+              <div class="skill-bar__fill skill-bar__fill--orange" data-width="80"></div>
+            </div>
+          </div>
+          <div class="skills__tags">
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">Linux</span>
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">Redis</span>
+            <span class="skill-tag">VS Code</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       BLOG SECTION (hidden for now)
+       ==================================================== -->
+  <!--
+  <section class="section" id="blog">
+    <div class="container">
+      <h2 class="section__title reveal">blog</h2>
+      <div class="blog__grid" id="blogGrid">
+        <p class="terminal__output" id="blogLoading">$ loading posts...</p>
+      </div>
+    </div>
+  </section>
+  -->
+
+  <!-- ====================================================
+       CONTACT SECTION
+       Terminal-style form + social links
+       ==================================================== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section__title reveal">contact</h2>
+
+      <div class="contact__grid">
+        <!-- Left: Contact form inside terminal window -->
+        <div class="terminal terminal--card reveal reveal--left">
+          <div class="terminal__header">
+            <span class="terminal__dot terminal__dot--red"></span>
+            <span class="terminal__dot terminal__dot--yellow"></span>
+            <span class="terminal__dot terminal__dot--green"></span>
+            <span class="terminal__title">mail --to dinesh</span>
+          </div>
+          <div class="terminal__body">
+            <form id="contactForm" action="#" method="POST">
+              <!-- Name field -->
+              <div class="contact__form-group">
+                <label class="contact__form-label" for="contactName">&gt; Name:</label>
+                <input
+                  type="text"
+                  id="contactName"
+                  name="name"
+                  class="terminal__input"
+                  placeholder="Your name"
+                  required
+                  autocomplete="name"
+                />
+              </div>
+
+              <!-- Email field -->
+              <div class="contact__form-group">
+                <label class="contact__form-label" for="contactEmail">&gt; Email:</label>
+                <input
+                  type="email"
+                  id="contactEmail"
+                  name="email"
+                  class="terminal__input"
+                  placeholder="you@example.com"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+
+              <!-- Message field -->
+              <div class="contact__form-group">
+                <label class="contact__form-label" for="contactMessage">&gt; Message:</label>
+                <textarea
+                  id="contactMessage"
+                  name="message"
+                  class="terminal__input"
+                  placeholder="Type your message here..."
+                  required
+                  rows="5"
+                ></textarea>
+              </div>
+
+              <!-- Submit -->
+              <button type="submit" class="terminal__submit">
+                <span class="terminal__prompt">$</span> send_message
+              </button>
+
+              <!-- Success / error message area -->
+              <p id="formStatus" class="terminal__output" style="margin-top: 12px; display: none;"></p>
+            </form>
+          </div>
+        </div>
+
+        <!-- Right: Social links & info -->
+        <div class="reveal reveal--right">
+          <div class="terminal terminal--card">
+            <div class="terminal__header">
+              <span class="terminal__dot terminal__dot--red"></span>
+              <span class="terminal__dot terminal__dot--yellow"></span>
+              <span class="terminal__dot terminal__dot--green"></span>
+              <span class="terminal__title">social_links.sh</span>
+            </div>
+            <div class="terminal__body">
+              <div class="terminal__line">
+                <span class="terminal__prompt">$</span>
+                <span class="terminal__command">cat contact_info.txt</span>
+              </div>
+              <div class="terminal__line terminal__output" style="margin-bottom: 20px;">
+                Feel free to reach out! I'm always open to discussing new projects,
+                creative ideas, or opportunities to be part of your vision.
+              </div>
+
+              <div class="contact__social">
+                <a
+                  href="https://github.com/thedineshbabu"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact__social-link"
+                  aria-label="GitHub"
+                >
+                  &#9741; GitHub
+                </a>
+                <a
+                  href="https://linkedin.com/in/thedineshbabu"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact__social-link"
+                  aria-label="LinkedIn"
+                >
+                  &#128279; LinkedIn
+                </a>
+                <a
+                  href="https://twitter.com/thedineshbabu"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact__social-link"
+                  aria-label="Twitter / X"
+                >
+                  &#128038; Twitter / X
+                </a>
+                <a
+                  href="mailto:hello@thedineshbabu.dev"
+                  class="contact__social-link"
+                  aria-label="Email"
+                >
+                  &#9993; Email
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       FOOTER
+       ==================================================== -->
+  <footer class="footer">
+    <p>
+      <span class="terminal__prompt">$</span>
+      echo "Built with <span class="footer__heart">&hearts;</span> by
+      <a href="#hero">Dinesh Manoharan</a> &copy; 2026"
+    </p>
+  </footer>
+
+  <!-- ====================================================
+       SCRIPTS — loaded at the end for performance
+       ==================================================== -->
+  <script src="scripts/theme.js"></script>
+  <script src="scripts/typing.js"></script>
+  <!-- <script src="scripts/blog.js"></script> -->
+  <script src="scripts/app.js"></script>
+
+</body>
+</html>
+

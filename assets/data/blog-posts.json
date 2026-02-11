@@ -1,0 +1,39 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with Cloud Architecture",
+    "date": "2026-01-15",
+    "excerpt": "A beginner-friendly guide to understanding cloud architecture patterns, from monoliths to microservices, and how to choose the right approach for your project.",
+    "tags": ["Cloud", "Architecture", "DevOps"],
+    "url": "#",
+    "readTime": "5 min read"
+  },
+  {
+    "id": 2,
+    "title": "Building Performant Web Apps with Vanilla JS",
+    "date": "2025-12-20",
+    "excerpt": "Why you don't always need a framework — practical patterns for building fast, maintainable web applications with plain JavaScript, HTML, and CSS.",
+    "tags": ["JavaScript", "Performance", "Web Dev"],
+    "url": "#",
+    "readTime": "7 min read"
+  },
+  {
+    "id": 3,
+    "title": "Docker Containers: From Zero to Production",
+    "date": "2025-11-10",
+    "excerpt": "Step-by-step tutorial on containerizing your applications, writing efficient Dockerfiles, and deploying to production with best practices.",
+    "tags": ["Docker", "DevOps", "Containers"],
+    "url": "#",
+    "readTime": "8 min read"
+  },
+  {
+    "id": 4,
+    "title": "The Art of Clean Code: Lessons Learned",
+    "date": "2025-10-05",
+    "excerpt": "Reflections on writing maintainable code after years of professional development — naming conventions, SOLID principles, and practical refactoring tips.",
+    "tags": ["Clean Code", "Best Practices", "Software Engineering"],
+    "url": "#",
+    "readTime": "6 min read"
+  }
+]
+
